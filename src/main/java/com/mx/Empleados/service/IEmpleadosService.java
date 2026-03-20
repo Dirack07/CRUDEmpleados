@@ -15,4 +15,5 @@ public interface IEmpleadosService {
 	void eliminar(int id);
 	
 	List<Empleados> listar();
+
 }

@@ -46,5 +46,16 @@ public class EmpleadosWS {
 	public void eliminar(@PathVariable int id) {
 		service.eliminar(id);
 	}
+	
+	@GetMapping("buscarPorNombre/{nombre}")
+	public Empleados buscarPorNombre(@PathVariable String nombre) {
+		return service.buscarPorNombre(nombre);
+	}
+	
+	@GetMapping("buscarPorArea/{area}")
+	public List<Empleados> buscarPorTipo(@PathVariable int area){
+		return service.buscarPorArea(area);
+	}
 }
+ 
 

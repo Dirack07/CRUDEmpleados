@@ -40,5 +40,13 @@ public class EmpleadosService implements IEmpleadosService {
 	public List<Empleados> listar() {
 		return dao.findAll(Sort.by(Sort.Direction.ASC, "id"));
 	}
+	
+	public Empleados buscarPorNombre(String nombre) {
+		return dao.findByNombreIgnoreCase(nombre);
+	}
+	
+	public List<Empleados> buscarPorArea(int area){
+		return dao.findByArea(area);
+	}
 
 }
